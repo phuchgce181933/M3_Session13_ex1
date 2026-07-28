@@ -1,0 +1,39 @@
+2026-07-29T02:34:45.194+07:00  INFO 5776 --- [ss13_demo] [Test worker] c.example.ss13_demo.SecurityConfigTest   : Starting SecurityConfigTest using Java 17.0.12 with PID 5776 (started by ADMIN in E:\JB-IOC-PTHB260316\M3\ss13_demo)
+2026-07-29T02:34:45.204+07:00  INFO 5776 --- [ss13_demo] [Test worker] c.example.ss13_demo.SecurityConfigTest   : No active profile set, falling back to 1 default profile: "default"
+2026-07-29T02:34:45.990+07:00  INFO 5776 --- [ss13_demo] [Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-29T02:34:46.060+07:00  INFO 5776 --- [ss13_demo] [Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 58 ms. Found 2 JPA repository interfaces.
+2026-07-29T02:34:47.134+07:00  INFO 5776 --- [ss13_demo] [Test worker] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-29T02:34:47.543+07:00  INFO 5776 --- [ss13_demo] [Test worker] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-29T02:34:48.862+07:00  INFO 5776 --- [ss13_demo] [Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-29T02:34:48.942+07:00  INFO 5776 --- [ss13_demo] [Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-29T02:34:49.447+07:00  INFO 5776 --- [ss13_demo] [Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@690e4b00
+2026-07-29T02:34:49.451+07:00  INFO 5776 --- [ss13_demo] [Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-29T02:34:49.558+07:00  WARN 5776 --- [ss13_demo] [Test worker] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-29T02:34:49.635+07:00  INFO 5776 --- [ss13_demo] [Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/ss13_demo]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.3
+	Default catalog/schema: ss13_demo/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-29T02:34:52.002+07:00  INFO 5776 --- [ss13_demo] [Test worker] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-29T02:34:52.199+07:00 DEBUG 5776 --- [ss13_demo] [Test worker] org.hibernate.SQL                        : 
+    alter table if exists users 
+       add column enabled boolean not null
+2026-07-29T02:34:52.274+07:00  INFO 5776 --- [ss13_demo] [Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-29T02:34:52.537+07:00  INFO 5776 --- [ss13_demo] [Test worker] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-29T02:34:53.393+07:00  WARN 5776 --- [ss13_demo] [Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-29T02:34:54.041+07:00  INFO 5776 --- [ss13_demo] [Test worker] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-07-29T02:34:57.053+07:00  INFO 5776 --- [ss13_demo] [Test worker] c.example.ss13_demo.SecurityConfigTest   : Started SecurityConfigTest in 12.173 seconds (process running for 13.51)
+2026-07-29T02:34:57.640+07:00  INFO 5776 --- [ss13_demo] [Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.ss13_demo.Ss13DemoApplicationTests]: Ss13DemoApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-29T02:34:57.645+07:00  INFO 5776 --- [ss13_demo] [Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.ss13_demo.Ss13DemoApplication for test class com.example.ss13_demo.Ss13DemoApplicationTests
+2026-07-29T02:34:57.649+07:00  INFO 5776 --- [ss13_demo] [Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.ss13_demo.Ss13DemoApplicationTests]: Ss13DemoApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-29T02:34:57.652+07:00  INFO 5776 --- [ss13_demo] [Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.ss13_demo.Ss13DemoApplication for test class com.example.ss13_demo.Ss13DemoApplicationTests
+2026-07-29T02:34:57.698+07:00  INFO 5776 --- [ss13_demo] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-29T02:34:57.703+07:00  INFO 5776 --- [ss13_demo] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-07-29T02:34:57.716+07:00  INFO 5776 --- [ss13_demo] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
